@@ -138,6 +138,10 @@ PHP sees it, so through a relay the app repeats the token in `X-Eloverblik-Autho
   `EloverblikApiException`. 429 and 503 mean "try again later" (`IsBusy`), 401 on the token call
   means the refresh token is wrong or expired (`IsUnauthorized`).
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
