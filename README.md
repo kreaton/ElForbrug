@@ -21,7 +21,7 @@
   <a href="https://github.com/kreaton/ElForbrug/stargazers"><img src="https://img.shields.io/github/stars/kreaton/ElForbrug?style=flat&logo=github&color=yellow" alt="GitHub stars"></a>
 </p>
 
-<p align="center">⭐ If El Forbrug earns a place on your machine, <a href="https://github.com/kreaton/ElForbrug">star it on GitHub</a> — it's free, made by one developer, and stars are how other people find it.</p>
+<p align="center">⭐ If El Forbrug earns a place on your machine, <a href="https://github.com/kreaton/ElForbrug">star it on GitHub</a> — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you <a href="https://www.buymeacoffee.com/phejndorf">buy me a coffee ☕</a> to show your appreciation.</p>
 
 <p align="center">
   <img src="docs/forbrug-dag.jpg" width="640" alt="El Forbrug: 30 days of consumption, one bar per day, with totals for kWh, cost and average price">
